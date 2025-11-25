@@ -1,4 +1,4 @@
-# TextUtils
+# TextUtils – A text formatting and analysis tool
 
 # Getting Started with Create React App
 
